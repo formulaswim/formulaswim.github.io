@@ -10,7 +10,7 @@ Static support site and privacy policy for the Formula Swim iPhone game. Plain H
 | `privacy.html` | Privacy Policy. Use as **Privacy Policy URL** in App Store Connect. |
 | `style.css` | Shared stylesheet (dark, racing-red accent, mobile-friendly). |
 | `app-ads.txt` | AdMob authorized-seller file. Must be served from the root of the domain. |
-| `.nojekyll` | Tells GitHub Pages to serve files as-is. |
+| `_config.yml` | Tells GitHub Pages (Jekyll) to leave `README.md` out of the published site. Do not add a `.nojekyll` file: that skips Jekyll, ignores the exclude, and publishes this README at `/README.md`. |
 
 ## Before publishing: replace the email placeholder
 

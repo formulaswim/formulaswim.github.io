@@ -1,0 +1,5 @@
+# GitHub Pages builds this repo with Jekyll from the root of main.
+# There is no .nojekyll file on purpose: with one, Jekyll does not run
+# and this exclude is ignored, so README.md is served at /README.md.
+exclude:
+  - README.md
